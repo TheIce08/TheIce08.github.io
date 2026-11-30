@@ -981,7 +981,7 @@ CDN 选购步骤：官网（CDNFly）注册账号 —— 加入用户群组云�
 
 ]]></content>
       <categories>
-        <category>掘美计划</category>
+        <category>资源中心</category>
       </categories>
       <tags>
         <tag>写作</tag>
@@ -1127,6 +1127,8 @@ Part-B  记录表
       </categories>
       <tags>
         <tag>新冠</tag>
+        <tag>日常</tag>
+        <tag>时事</tag>
       </tags>
   </entry>
   <entry>
@@ -1443,7 +1445,7 @@ text
 
 ]]></content>
       <categories>
-        <category>Butterfly🦋</category>
+        <category>经验分享</category>
       </categories>
       <tags>
         <tag>分享</tag>
@@ -1515,7 +1517,7 @@ inject:  head:  - ...  bottom:  - ...  - &lt;script type="text/javascript" src="
 然后你就拥有了一个好看且功能丰富的右键菜单了！
 ]]></content>
       <categories>
-        <category>Butterfly🦋</category>
+        <category>经验分享</category>
       </categories>
       <tags>
         <tag>分享</tag>
@@ -1539,7 +1541,7 @@ inject:  head:    # 自定义css    - &lt;link rel="stylesheet" href="/css/style
 
 ]]></content>
       <categories>
-        <category>Butterfly🦋</category>
+        <category>经验分享</category>
       </categories>
       <tags>
         <tag>分享</tag>
@@ -1861,6 +1863,12 @@ Deploy to remote sites$ hexo deploy
 
 More info: Deployment
 ]]></content>
+      <categories>
+        <category>站点公告</category>
+      </categories>
+      <tags>
+        <tag>Hexo</tag>
+      </tags>
   </entry>
   <entry>
     <title>新人入站必读</title>
